@@ -43,7 +43,7 @@ device in one line: the NeoPlay store itself, then NEO Code, NEO Stop Motion,
 NEO Arcade, NEO Piano and NEO STEM, then GCompris and KTurtle from apt.
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/ThingEdu/neo-play-catalog/main/scripts/install_default.sh | bash
+curl -sSL https://raw.githubusercontent.com/ThingEdu/neo-play-hub/main/scripts/install_default.sh | bash
 ```
 
 NeoAiSport, Tux Paint and Stellarium are not part of the default set — install

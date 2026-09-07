@@ -13,7 +13,7 @@
 #
 # Usage:
 #   Local:  bash scripts/install_default.sh
-#   Remote: curl -sSL https://raw.githubusercontent.com/ThingEdu/neo-play-catalog/main/scripts/install_default.sh | bash
+#   Remote: curl -sSL https://raw.githubusercontent.com/ThingEdu/neo-play-hub/main/scripts/install_default.sh | bash
 # ==============================================================================
 # No `-e`: one failing app must not abort the whole batch. Failures are
 # collected and reported in a summary at the end instead.
@@ -32,7 +32,7 @@ FAILED=()
 # its installer lives in *this* repo (the app repo is private).
 RAW="https://raw.githubusercontent.com"
 APP_SCRIPTS=(
-    "neo-play|$RAW/ThingEdu/neo-play-catalog/main/scripts/install_on_neo.sh"
+    "neo-play|$RAW/ThingEdu/neo-play-hub/main/scripts/install_on_neo.sh"
     "neo-code|$RAW/ThingEdu/neo-code/main/scripts/install_on_neo.sh"
     "neo-stopmotion|$RAW/ThingEdu/neo-stopmotion/main/scripts/install_on_neo.sh"
     "neo-arcade|$RAW/ThingEdu/neo-arcade/main/scripts/install_on_neo.sh"

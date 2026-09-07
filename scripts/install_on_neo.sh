@@ -11,7 +11,7 @@
 #
 # Usage:
 #   Local:  bash scripts/install_on_neo.sh
-#   Remote: curl -sSL https://raw.githubusercontent.com/ThingEdu/neo-play-catalog/main/scripts/install_on_neo.sh | bash
+#   Remote: curl -sSL https://raw.githubusercontent.com/ThingEdu/neo-play-hub/main/scripts/install_on_neo.sh | bash
 #
 # Options:
 #   --autostart        Boot straight into NEO Play fullscreen (XDG autostart)
@@ -25,14 +25,14 @@ set -euo pipefail
 # repo (ThingEdu/neo-play) is private, so its assets aren't downloadable from a
 # device. Tags here are app-prefixed (neo-play-vX.Y.Z) since the catalog can
 # host assets for more than one app.
-REPO="ThingEdu/neo-play-catalog"
+REPO="ThingEdu/neo-play-hub"
 PKG="neo-play"                # dpkg Package: name; launch command of the same name
 DISPLAY_NAME="NEO Play"
 # v2.0.0 ships as a GitHub *pre-release*: `releases/latest` skips pre-releases,
 # so the default is pinned here and bumped on each release of this script.
 DEFAULT_VERSION="2.2.2"
 AUTOSTART_FILE="$HOME/.config/autostart/neo-play.desktop"
-RAW_INSTALL_URL="https://raw.githubusercontent.com/ThingEdu/neo-play-catalog/main/scripts/install_on_neo.sh"
+RAW_INSTALL_URL="https://raw.githubusercontent.com/ThingEdu/neo-play-hub/main/scripts/install_on_neo.sh"
 
 # -- Parse arguments -----------------------------------------------------------
 AUTOSTART=false
